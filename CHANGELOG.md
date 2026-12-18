@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning][semver].
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-18
+
+### Fixed
+
+- Allow composer/installers ^2.4. Versions below 2.4.0 are affected by a security advisory (GHSA-cq4x-wmwc-7frq), so Composer refuses to install them.
+
 ## [0.3.2] - 2024-09-12
 
 - TMS-1063: Change post_date from 'created' to 'published_at'
